@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build artifacts
+frontend/dist/
+*.egg-info/
+
+# Data
+*.db
+*.sqlite
+/data/
+
+# IDE
+.vscode/
+.idea/
+.env
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Docker volumes
+neo4j_data/
+chroma_data/
